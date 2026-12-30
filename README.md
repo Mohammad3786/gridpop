@@ -6,7 +6,7 @@ Offline 8×8 block puzzle built with **Flutter**, **Flame**, **Riverpod**, and *
 
 ## Download APK
 
-- **Latest release:** [`gridpop-v0.1.0-arm64.apk`](https://github.com/Mohammad3786/gridpop/releases/latest) (`17.6 MB`, well under the 40 MB PRD target — `arm64-v8a`, Android 8+)
+- **Latest APK (`arm64-v8a`):** [`releases/gridpop-v0.1.0-arm64.apk`](https://github.com/Mohammad3786/gridpop/raw/main/releases/gridpop-v0.1.0-arm64.apk) (`17.6 MB`, well under the 40 MB PRD target — Android 8+)
 - **SHA-256:** `64aeb817b168246fb663c48e4619ba928d83582e67901aec7efc5660cc09d813`
 
 ## What's Included (P0 Launch Scope)
